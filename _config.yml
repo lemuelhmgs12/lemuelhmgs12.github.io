@@ -21,7 +21,7 @@ avatar_image: /img/profile_picture.png
 
 #-------------------------------
 # Contact links
-linkedln: "https://www.linkedin.com/in/lemuel-gebreselassie-28305080/"
+linkedin: "https://www.linkedin.com/in/lemuel-gebreselassie-28305080/"
 github: "https://github.com/lemuelhmgs12"
 paginate: 6
 paginate_path: "/page/:num"
